@@ -1,0 +1,12 @@
+
+
+#root {
+    display: flex;
+    gap: 15px;
+    padding: 20px;
+}
+
+#root div {
+    background-color: green;
+    border: 2px solid black;
+}
